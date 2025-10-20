@@ -34,10 +34,3 @@ It tells the story of *Miles Morales*, a teenager who becomes a new Spider-Man a
 - It shows that **anyone can be a hero**
 
 ---
-
-## 🔗 Learn More
-You can read more here: [Marvel’s Official Page](https://www.marvel.com/movies/spider-man-into-the-spider-verse)
-
----
-
-![Spider-Man Poster](https://upload.wikimedia.org/wikipedia/en/7/7e/Spider-Man_Into_the_Spider-Verse_poster.png)
